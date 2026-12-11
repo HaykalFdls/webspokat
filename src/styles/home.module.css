@@ -660,57 +660,220 @@
   margin-bottom: 3px;
 }
 
-.partners {
-  padding: 70px 24px 74px;
+.clientsSection {
+  overflow: hidden;
+  padding: 50px 0 62px;
   background: #fff;
 }
 
-.partnersIntro {
-  max-width: 680px;
+.clientsHeader {
+  width: min(1200px, calc(100% - 48px));
+  margin: 0 auto 24px;
 }
 
-.partnersTitle {
+.clientsTitle {
   margin: 0;
-  color: var(--navy);
-  font-size: clamp(25px, 3.2vw, 36px);
+  color: #64748b;
+  font-size: 10px;
   font-weight: 800;
-  letter-spacing: -0.05em;
-  line-height: 1.2;
+  letter-spacing: 0.16em;
+  text-align: center;
 }
 
-.partnerList {
-  margin-top: 30px;
+.clientMarquee {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.clientMarquee::before,
+.clientMarquee::after {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  bottom: 0;
+  width: clamp(38px, 8vw, 128px);
+  pointer-events: none;
+  content: "";
+}
+
+.clientMarquee::before {
+  left: 0;
+  background: linear-gradient(90deg, #fff 4%, rgb(255 255 255 / 0%) 100%);
+}
+
+.clientMarquee::after {
+  right: 0;
+  background: linear-gradient(270deg, #fff 4%, rgb(255 255 255 / 0%) 100%);
+}
+
+.clientMarqueeTrack {
+  display: flex;
+  width: max-content;
+  animation: clientMarqueeScroll 36s linear infinite;
+}
+
+.clientMarquee:hover .clientMarqueeTrack,
+.clientMarquee:focus-within .clientMarqueeTrack {
+  animation-play-state: paused;
+}
+
+.clientMarqueeGroup {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 54px;
+  padding: 4px 27px;
+}
+
+.clientLogoBox {
+  width: 158px;
+  height: 66px;
+  flex: 0 0 auto;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  border: 1px solid var(--border);
-  border-radius: 5px;
+  place-items: center;
+  filter: grayscale(1);
+  opacity: 0.62;
+  transition:
+    filter 300ms ease,
+    opacity 300ms ease,
+    transform 300ms ease;
 }
 
-.partnerBadge {
-  min-height: 75px;
-  padding: 15px;
+.clientMarquee:hover .clientLogoBox,
+.clientMarquee:focus-within .clientLogoBox {
+  filter: grayscale(0);
+  opacity: 1;
+}
+
+.clientLogoBox:hover {
+  transform: scale(1.05);
+}
+
+.clientLogoImage {
+  width: auto;
+  max-width: 150px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.clientWordmark {
+  width: 100%;
+  min-height: 48px;
   display: flex;
   align-items: center;
-  gap: 12px;
-  color: #334155;
-  font-size: 11px;
-  font-weight: 750;
+  justify-content: center;
+  color: #475569;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
 }
 
-.partnerBadge + .partnerBadge {
-  border-left: 1px solid var(--border);
+.wordmarkDonatello {
+  color: #a51f36;
+  font-style: italic;
+  letter-spacing: 0.015em;
 }
 
-.partnerIndex {
-  color: var(--accent);
+.wordmarkElizabeth {
+  color: #213f6f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.wordmarkYongki,
+.wordmarkRajaEmas {
+  flex-direction: column;
+  gap: 4px;
+  color: #1e293b;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: 0.09em;
+}
+
+.wordmarkYongki small,
+.wordmarkRajaEmas small {
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.34em;
+}
+
+.wordmarkRajaEmas {
+  color: #b7791f;
+  font-family: Georgia, "Times New Roman", serif;
+  letter-spacing: 0.14em;
+}
+
+.wordmarkCatenzo {
+  color: #18212e;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+}
+
+.wordmarkTriset {
+  color: #285d78;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 850;
+  letter-spacing: 0.06em;
+}
+
+.wordmarkHospital {
+  gap: 8px;
+  color: #216b57;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.medicalMark {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.hospitalWordmark {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-family: Arial, Helvetica, sans-serif;
   font-size: 10px;
   font-weight: 850;
+  letter-spacing: 0.13em;
+  text-align: left;
 }
 
-.partnerDisclaimer {
-  margin: 11px 0 0;
-  color: #94a3b8;
-  font-size: 9px;
+.hospitalWordmark small {
+  padding: 3px 5px;
+  border: 1px solid currentColor;
+  border-radius: 2px;
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+@keyframes clientMarqueeScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
 }
 
 .workflow {
@@ -1064,18 +1227,6 @@
     font-size: 10px;
   }
 
-  .partnerList {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .partnerBadge:nth-child(3) {
-    border-left: 0;
-  }
-
-  .partnerBadge:nth-child(n + 3) {
-    border-top: 1px solid var(--border);
-  }
-
   .workflowList {
     grid-template-columns: 1fr;
     gap: 0;
@@ -1124,6 +1275,48 @@
 
   .orderForm {
     padding: 29px 24px 25px;
+  }
+}
+
+@media (max-width: 720px) {
+  .clientsSection {
+    padding: 44px 0 54px;
+  }
+
+  .clientsHeader {
+    width: calc(100% - 40px);
+    margin-bottom: 20px;
+  }
+
+  .clientMarqueeGroup {
+    gap: 38px;
+    padding-right: 19px;
+    padding-left: 19px;
+  }
+
+  .clientLogoBox {
+    width: 138px;
+    height: 58px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .clientMarqueeTrack {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    animation: none;
+  }
+
+  .clientMarqueeGroup {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 16px 25px;
+  }
+
+  .clientMarqueeGroup[aria-hidden="true"] {
+    display: none;
   }
 }
 

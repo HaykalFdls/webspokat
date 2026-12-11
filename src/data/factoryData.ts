@@ -120,12 +120,57 @@ export const PRODUCT_CATALOG: CatalogProduct[] = [
   },
 ];
 
-export const PARTNER_AUDIENCES = [
-  "Pemilik brand lokal",
-  "Distro & retail",
-  "Korporasi & pengadaan",
-  "Instansi & komunitas",
-];
+export const CLIENT_LOGOS = [
+  {
+    id: "donatello",
+    name: "Donatello",
+    imagePath: "/images/clients/logo-donatello.png",
+    hasImage: false,
+    variant: "donatello",
+  },
+  {
+    id: "elizabeth",
+    name: "Elizabeth",
+    imagePath: "/images/clients/logo-elizabeth.png",
+    hasImage: false,
+    variant: "elizabeth",
+  },
+  {
+    id: "yongki-komaladi",
+    name: "Yongki Komaladi",
+    imagePath: "/images/clients/logo-yongki.png",
+    hasImage: false,
+    variant: "yongki",
+  },
+  {
+    id: "raja-emas",
+    name: "Raja Emas",
+    imagePath: "/images/clients/logo-rajaemas.png",
+    hasImage: false,
+    variant: "rajaEmas",
+  },
+  {
+    id: "catenzo",
+    name: "Catenzo",
+    imagePath: "/images/clients/logo-catenzo.png",
+    hasImage: false,
+    variant: "catenzo",
+  },
+  {
+    id: "triset",
+    name: "Triset",
+    imagePath: "/images/clients/logo-triset.png",
+    hasImage: false,
+    variant: "triset",
+  },
+  {
+    id: "rumah-sakit",
+    name: "Institusi Rumah Sakit",
+    imagePath: "/images/clients/logo-rumahsakit.png",
+    hasImage: false,
+    variant: "hospital",
+  },
+] as const;
 
 export const MANUFACTURING_ADVANTAGES = [
   {

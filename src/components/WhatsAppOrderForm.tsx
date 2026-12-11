@@ -36,7 +36,8 @@ export default function WhatsAppOrderForm() {
       `Catatan / link referensi: ${reference || "-"}`,
     ].join("\n");
 
-    const whatsappUrl = `https://wa.me/${"+62-851-1160-5776"}?text=${encodeURIComponent(message)}`;
+    const phoneNumber = "6285111605776"; // Hanya angka, tanpa + atau -
+const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, "_blank", "noopener,noreferrer");
   }
 
