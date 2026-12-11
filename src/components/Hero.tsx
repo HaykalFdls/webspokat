@@ -10,7 +10,7 @@ export default function Hero() {
         <div className={styles.heroCopy}>
           <p className={styles.heroEyebrow}>
             <span className={styles.eyebrowLine} />
-            Mitra makloon sepatu pria · OEM / ODM
+            Mitra makloon sepatu pria dan wanita · OEM / ODM
           </p>
           <h1 className={styles.heroTitle}>
             Punya desain sepatu?

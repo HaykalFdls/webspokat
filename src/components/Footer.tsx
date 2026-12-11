@@ -9,11 +9,11 @@ export default function Footer() {
         <div className={styles.footerIntro}>
           <div className={styles.footerBrand}>
             <span className={styles.brandMark} aria-hidden="true">M</span>
-            <span>MAKLOON SEPATU</span>
+            <span>Billfold03</span>
           </div>
           <p className={styles.footerText}>
             Partner OEM/ODM untuk pemilik brand lokal, distro, dan kebutuhan
-            pengadaan sepatu pria.
+            pengadaan sepatu pria dan wanita.
           </p>
         </div>
 

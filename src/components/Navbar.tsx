@@ -8,7 +8,7 @@ export default function Navbar() {
         <Link href="/" className={styles.brand} aria-label="Makloon Sepatu, beranda">
           <span className={styles.brandMark} aria-hidden="true">M</span>
           <span className={styles.brandText}>
-            <span className={styles.brandName}>MAKLOON SEPATU</span>
+            <span className={styles.brandName}>Billfold03</span>
             <span className={styles.brandCaption}>OEM / ODM MANUFACTURING</span>
           </span>
         </Link>
